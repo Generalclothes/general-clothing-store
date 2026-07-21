@@ -1,48 +1,311 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GENERAL Clothing</title>
-</head>
-<body style="font-family: Arial, sans-serif; margin:0; background:#f5f5f5;">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GENERAL Clothing</title>
 
-<header style="background:black;color:white;padding:20px;text-align:center;">
-    <h1>GENERAL Clothing</h1>
-    <p>Wear Confidence.</p>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f5f5f5;
+}
+
+header{
+background:#111;
+color:white;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#FFD700;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#FFD700;
+}
+
+.hero{
+height:500px;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=1500&q=80');
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:30px;
+}
+
+.btn{
+background:#FFD700;
+padding:15px 35px;
+color:black;
+text-decoration:none;
+font-weight:bold;
+border-radius:30px;
+}
+
+.section-title{
+text-align:center;
+margin:60px 0 30px;
+font-size:35px;
+color:#111;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+padding:0 40px 50px;
+}
+
+.card{
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:320px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+}
+
+.price{
+padding:0 15px;
+font-size:22px;
+color:#b8860b;
+font-weight:bold;
+}
+
+.buy{
+display:block;
+margin:15px;
+padding:12px;
+background:#111;
+color:white;
+text-align:center;
+text-decoration:none;
+border-radius:6px;
+}
+
+.buy:hover{
+background:#FFD700;
+color:black;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+GC
+</div>
+
+<nav>
+
+<a href="#">Home</a>
+
+<a href="#">Shop</a>
+
+<a href="#">Collections</a>
+
+<a href="#">About</a>
+
+<a href="#">Contact</a>
+
+</nav>
+
 </header>
 
-<section style="padding:30px;text-align:center;">
-    <h2>Welcome to GENERAL Clothing</h2>
-    <p>Discover premium fashion for men and women.</p>
+<section class="hero">
 
-    <button style="padding:15px 30px;background:black;color:white;border:none;border-radius:5px;">
-        Shop Now
-    </button>
-</section>
+<h1>Wear Confidence.<br>Wear GENERAL.</h1>
 
-<section style="display:flex;justify-content:center;gap:20px;flex-wrap:wrap;padding:20px;">
+<p>Premium Fashion For Men & Women</p>
 
-<div style="background:white;padding:20px;width:250px;border-radius:10px;">
-<h3>Premium Hoodie</h3>
-<p>₦28,500</p>
-</div>
-
-<div style="background:white;padding:20px;width:250px;border-radius:10px;">
-<h3>Classic T-Shirt</h3>
-<p>₦12,500</p>
-</div>
-
-<div style="background:white;padding:20px;width:250px;border-radius:10px;">
-<h3>Denim Jeans</h3>
-<p>₦19,000</p>
-</div>
+<a href="#" class="btn">SHOP NOW</a>
 
 </section>
 
-<footer style="background:black;color:white;text-align:center;padding:20px;">
+<h2 class="section-title">
+Featured Products
+</h2><section class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80" alt="Luxury Suit">
+<h3>Luxury Suit</h3>
+<p class="price">₦85,000</p>
+<a href="#" class="buy">Add to Cart</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80" alt="Classic Shirt">
+<h3>Classic Shirt</h3>
+<p class="price">₦18,500</p>
+<a href="#" class="buy">Add to Cart</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80" alt="Sneakers">
+<h3>Premium Sneakers</h3>
+<p class="price">₦45,000</p>
+<a href="#" class="buy">Add to Cart</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=80" alt="Jacket">
+<h3>Designer Jacket</h3>
+<p class="price">₦35,000</p>
+<a href="#" class="buy">Add to Cart</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80" alt="Women's Fashion">
+<h3>Women's Collection</h3>
+<p class="price">₦28,000</p>
+<a href="#" class="buy">Add to Cart</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80" alt="Streetwear">
+<h3>Streetwear Outfit</h3>
+<p class="price">₦32,000</p>
+<a href="#" class="buy">Add to Cart</a>
+</div>
+
+</section>
+
+<section style="background:#111;color:white;padding:60px 20px;text-align:center;">
+<h2 style="font-size:36px;margin-bottom:20px;">Why Shop With GENERAL Clothing?</h2>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px;max-width:1100px;margin:auto;">
+
+<div>
+<h3>🚚 Fast Delivery</h3>
+<p>Nationwide delivery across Nigeria.</p>
+</div>
+
+<div>
+<h3>💳 Secure Payments</h3>
+<p>Safe and reliable checkout.</p>
+</div>
+
+<div>
+<h3>⭐ Premium Quality</h3>
+<p>Only quality fashion products.</p>
+</div>
+
+<div>
+<h3>🎧 24/7 Support</h3>
+<p>We're always ready to help.</p>
+</div>
+
+</div>
+
+</section><section style="padding:60px 20px;background:#f8f8f8;text-align:center;">
+
+<h2 style="font-size:36px;color:#111;margin-bottom:20px;">
+Contact GENERAL Clothing
+</h2>
+
+<p style="font-size:18px;margin-bottom:10px;">
+📍 Nigeria
+</p>
+
+<p style="font-size:18px;margin-bottom:10px;">
+📞 +234 9031607072
+</p>
+
+<p style="font-size:18px;margin-bottom:30px;">
+📧 stevechris1025@gmail.com
+</p>
+
+<a href="https://wa.me/2349031607072"
+style="display:inline-block;background:#25D366;color:white;padding:15px 30px;
+text-decoration:none;border-radius:40px;font-size:18px;font-weight:bold;">
+Chat on WhatsApp
+</a>
+
+</section>
+
+<footer>
+
+<h2 style="color:#FFD700;">
+GENERAL Clothing
+</h2>
+
+<p style="margin:20px 0;">
+Wear Confidence. Wear GENERAL.
+</p>
+
+<p>
+Follow us on Facebook | Instagram | TikTok
+</p>
+
+<br>
+
+<p>
 © 2026 GENERAL Clothing. All Rights Reserved.
+</p>
+
 </footer>
 
 </body>
+
 </html>
